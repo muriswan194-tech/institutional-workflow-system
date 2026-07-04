@@ -1,0 +1,50 @@
+{
+  "summary": "The week has progress on module review, but upload, reporting, certificate verification, and coordination follow-up need structured action.",
+  "actions": [
+    {
+      "id": "A1",
+      "workstream": "Course operations",
+      "action": "Confirm final file names for upload",
+      "owner": "Content Lead",
+      "deadline": "Thursday",
+      "status": "Open",
+      "evidence": "Course module upload is delayed because final file names are not confirmed."
+    },
+    {
+      "id": "A2",
+      "workstream": "Course review",
+      "action": "Complete review for two ready modules",
+      "owner": "Review Lead",
+      "deadline": "Thursday",
+      "status": "In progress",
+      "evidence": "Two modules are ready for review by Thursday."
+    },
+    {
+      "id": "A3",
+      "workstream": "Reporting",
+      "action": "Add pending recordings to weekly report",
+      "owner": "Reporting Lead",
+      "deadline": "Friday",
+      "status": "Open",
+      "evidence": "Weekly report is due on Friday and must include pending recordings."
+    },
+    {
+      "id": "A4",
+      "workstream": "Certificates",
+      "action": "Verify certificate list",
+      "owner": "Review Lead",
+      "deadline": "Friday",
+      "status": "Open",
+      "evidence": "Certificate list needs verification before the report is sent."
+    },
+    {
+      "id": "A5",
+      "workstream": "Coordination",
+      "action": "Send faculty coordination follow-up",
+      "owner": "Coordinator",
+      "deadline": "Wednesday",
+      "status": "Open",
+      "evidence": "Faculty coordination follow-up is still pending."
+    }
+  ]
+}

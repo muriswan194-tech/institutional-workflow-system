@@ -62,6 +62,17 @@ Structured action:
 - Follow-up: Confirm upload status and faculty approval
 ```
 
+## Working Demo
+
+Open [`demo/demo.html`](demo/demo.html) in a browser to see a small working dashboard that converts synthetic rough operations notes into structured actions, owners, deadlines, and status cards.
+
+The demo uses:
+
+- [`demo/sample-input.json`](demo/sample-input.json)
+- [`demo/sample-output.json`](demo/sample-output.json)
+
+It is intentionally lightweight: no backend, no external services, no private data.
+
 ## Privacy Boundary
 
 This repository uses public-safe, synthetic examples only. It is intended to show workflow structure, not private institutional content.
@@ -71,4 +82,3 @@ See [PRIVACY.md](PRIVACY.md) for the data boundary used by this project.
 ## Adaptation
 
 Use [ADAPTATION_GUIDE.md](ADAPTATION_GUIDE.md) to adapt this framework to your own team or institution.
-
